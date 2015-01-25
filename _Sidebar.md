@@ -1,1 +1,1 @@
-Thisisanapplicationforsearchingforpostsbydate,place,ortimeforFacebook  
+This is an application for searching for posts by date, place, or time for Facebook.  
